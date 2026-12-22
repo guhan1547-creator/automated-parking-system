@@ -1,3 +1,4 @@
+
 # Automated Parking Space Detection and Allocation System
 
 ## Project Overview
