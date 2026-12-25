@@ -53,12 +53,12 @@ gcc -Wall -Wextra -std=c11 main.c -o parking_system.exe
 parking_system.exe
 ```
 
-## Unified Menu Options (`main.c`)
-1. **Display Parking Slot Summary (Outputs 1 & 2)** — Shows total, occupied, and available slots with individual status and vehicle numbers.
-2. **Vehicle Entry (Output 3)** — Registers an incoming vehicle, prevents duplicate parking, allocates the first available slot, and records entry time.
-3. **Vehicle Exit & Parking Bill (Output 4)** — Computes parking duration and fee (Rs. 20/hr, min 1 hr rounded up), logs the session into the daily report, and frees the slot.
-4. **Calculate Parking Charge (Output 5)** — Calculates fees from manually entered 24-hour (`HH MM`) entry/exit times and logs the record into the daily report.
-5. **Generate Daily Utilization Report (Output 6)** — Displays the daily utilization summary and saves it to `daily_report.txt`.
+## Menu Options (`main.c`)
+1. **Display Parking Slot Summary** — Shows total, occupied, and available slots with individual status and vehicle numbers.
+2. **Vehicle Entry** — Registers an incoming vehicle, prevents duplicate parking, allocates the first available slot, and records entry time.
+3. **Vehicle Exit & Parking Bill** — Computes parking duration and fee (Rs. 20/hr, min 1 hr rounded up), logs the session into the daily report, and frees the slot.
+4. **Calculate Parking Charge (HH MM)** — Calculates fees from manually entered 24-hour (`HH MM`) entry/exit times and logs the record into the daily report.
+5. **Generate Daily Utilization Report** — Displays the daily utilization summary and saves it to `daily_report.txt`.
 6. **Exit Program** — Saves the daily report and exits.
 
 ## Project Team

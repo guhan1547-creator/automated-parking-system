@@ -524,11 +524,11 @@ int main(void)
     while (1)
     {
         printf("\n===== AUTOMATED PARKING MANAGEMENT SYSTEM =====\n");
-        printf("1. Display Parking Slot Summary     (Output 1 & 2)\n");
-        printf("2. Vehicle Entry                    (Output 3)\n");
-        printf("3. Vehicle Exit & Parking Bill      (Output 4)\n");
-        printf("4. Calculate Parking Charge (HH MM) (Output 5)\n");
-        printf("5. Generate Daily Utilization Report(Output 6)\n");
+        printf("1. Display Parking Slot Summary\n");
+        printf("2. Vehicle Entry\n");
+        printf("3. Vehicle Exit & Parking Bill\n");
+        printf("4. Calculate Parking Charge (HH MM)\n");
+        printf("5. Generate Daily Utilization Report\n");
         printf("6. Exit Program\n");
         printf("Enter your choice (1-6): ");
 
