@@ -40,11 +40,7 @@ The system aims to reduce manual work, avoid duplicate slot allocation, and impr
 - Time Handling using `time.h`
 
 ## Project Structure
-- `main.c` — Unified Automated Parking Management System integrating all team modules (Outputs 1–6) with shared slot state and daily reporting.
-- `output1.c` — Individual module for parking slot summary (Output 1).
-- `output2.c` — Individual module for basic parking slot allocation (Output 2).
-- `output3and4.c` — Individual module for vehicle entry, duplicate prevention, exit, and automatic time-based billing (Outputs 3 & 4).
-- `output5and6.c` — Individual module for manual parking charge calculation and daily utilization report generation (Outputs 5 & 6).
+- `main.c` — Single unified Automated Parking Management System integrating all team modules (Outputs 1–6) with shared slot state and daily reporting. *(The original individual `output*.c` submissions remain preserved in git history and the teammate branches.)*
 
 ## How to Compile and Run
 ```bash
