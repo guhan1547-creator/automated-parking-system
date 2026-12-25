@@ -39,6 +39,32 @@ The system aims to reduce manual work, avoid duplicate slot allocation, and impr
 - String Handling
 - Time Handling using `time.h`
 
+## Project Structure
+- `main.c` — Unified Automated Parking Management System integrating all team modules (Outputs 1–6) with shared slot state and daily reporting.
+- `output1.c` — Individual module for parking slot summary (Output 1).
+- `output2.c` — Individual module for basic parking slot allocation (Output 2).
+- `output3and4.c` — Individual module for vehicle entry, duplicate prevention, exit, and automatic time-based billing (Outputs 3 & 4).
+- `output5and6.c` — Individual module for manual parking charge calculation and daily utilization report generation (Outputs 5 & 6).
+
+## How to Compile and Run
+```bash
+gcc -Wall -Wextra -std=c11 main.c -o parking_system
+./parking_system
+```
+On Windows (MinGW):
+```bash
+gcc -Wall -Wextra -std=c11 main.c -o parking_system.exe
+parking_system.exe
+```
+
+## Unified Menu Options (`main.c`)
+1. **Display Parking Slot Summary (Outputs 1 & 2)** — Shows total, occupied, and available slots with individual status and vehicle numbers.
+2. **Vehicle Entry (Output 3)** — Registers an incoming vehicle, prevents duplicate parking, allocates the first available slot, and records entry time.
+3. **Vehicle Exit & Parking Bill (Output 4)** — Computes parking duration and fee (Rs. 20/hr, min 1 hr rounded up), logs the session into the daily report, and frees the slot.
+4. **Calculate Parking Charge (Output 5)** — Calculates fees from manually entered 24-hour (`HH MM`) entry/exit times and logs the record into the daily report.
+5. **Generate Daily Utilization Report (Output 6)** — Displays the daily utilization summary and saves it to `daily_report.txt`.
+6. **Exit Program** — Saves the daily report and exits.
+
 ## Project Team
 **Team 11**
 
